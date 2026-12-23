@@ -4,8 +4,8 @@
 
 <!-- repomap:auto:start (tools/repomap.py — لا تعدّل يدوياً) -->
 ## Code index (auto)
-> 9 ملفاً · 902 سطراً. للتفاصيل: Grep باسم الرمز ثم Read بنطاق أسطر، لا تقرأ الملفات الكبيرة كاملة.
-> الأكبر: index.html 514 · repomap.py 146 · unpack-zip.yml 79 · CLAUDE.md 52 · repomap.yml 41 · sw.js 31 · repo-map.md 24 · manifest.json 13
+> 9 ملفاً · 907 سطراً. للتفاصيل: Grep باسم الرمز ثم Read بنطاق أسطر، لا تقرأ الملفات الكبيرة كاملة.
+> الأكبر: index.html 514 · repomap.py 151 · unpack-zip.yml 79 · CLAUDE.md 52 · repomap.yml 41 · sw.js 31 · repo-map.md 24 · manifest.json 13
 
 ### ./
 - CLAUDE.md (52)
@@ -19,5 +19,5 @@
 ### docs/
 - repo-map.md (24)
 ### tools/
-- repomap.py (146): files, symbols, build, main
+- repomap.py (151): files, symbols, build, main
 <!-- repomap:auto:end -->
